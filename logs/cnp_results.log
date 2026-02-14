@@ -1,0 +1,761 @@
+2026-02-14 20:41:50,500 [MainThread] 
+>>> Durchlauf 1/5 fuer Aufgabenklasse A
+2026-02-14 20:41:50,501 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:41:50,502 [ThreadPoolExecutor-0_0] Manager -> Award 'developer-0' fuer 'Requirements Analysis' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:41:53,750 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 20:41:53,790 [ThreadPoolExecutor-0_1] Manager -> Award 'developer-0' fuer 'System Design' (wait=3.287s, cfp=0.000s)
+2026-02-14 20:41:54,366 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 20:41:54,392 [ThreadPoolExecutor-0_2] Manager -> Award 'developer-0' fuer 'Modul A Development' (wait=3.888s, cfp=0.000s)
+2026-02-14 20:41:54,392 [ThreadPoolExecutor-0_3] Manager -> Award 'developer-0' fuer 'Modul B Development' (wait=3.888s, cfp=0.000s)
+2026-02-14 20:41:54,393 [ThreadPoolExecutor-0_4] Manager -> Award 'developer-0' fuer 'Modul C Development' (wait=3.888s, cfp=0.000s)
+2026-02-14 20:41:55,123 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 20:41:55,123 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 20:41:55,124 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 20:41:55,146 [ThreadPoolExecutor-0_5] Manager -> Award 'developer-0' fuer 'Integration' (wait=4.641s, cfp=0.000s)
+2026-02-14 20:41:55,646 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 20:41:55,647 [ThreadPoolExecutor-0_6] Manager -> Award 'developer-0' fuer 'System Testing' (wait=5.142s, cfp=0.000s)
+2026-02-14 20:41:56,008 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 20:41:56,048 [ThreadPoolExecutor-0_7] Manager -> Award 'developer-0' fuer 'Deployment' (wait=5.542s, cfp=0.000s)
+2026-02-14 20:41:56,275 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 20:41:56,275 [MainThread] 
+============================================================
+2026-02-14 20:41:56,276 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Contract-Net-Protocol)
+2026-02-14 20:41:56,276 [MainThread] ============================================================
+2026-02-14 20:41:56,276 [MainThread]   Gesamtlatenz:              5.774s
+2026-02-14 20:41:56,276 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:41:56,277 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:41:56,277 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:41:56,277 [MainThread]   Nachrichten gesamt:        176
+2026-02-14 20:41:56,277 [MainThread]   Delegations-Overhead:      30.276s
+2026-02-14 20:41:56,277 [MainThread]   Bottleneck-Events:         215
+2026-02-14 20:41:56,277 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 20:41:56,278 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:41:56,278 [MainThread]     analyst-0: 0.0%
+2026-02-14 20:41:56,278 [MainThread]     analyst-1: 0.0%
+2026-02-14 20:41:56,278 [MainThread]     developer-0: 71.0%
+2026-02-14 20:41:56,278 [MainThread]     developer-1: 0.0%
+2026-02-14 20:41:56,278 [MainThread]     developer-2: 0.0%
+2026-02-14 20:41:56,279 [MainThread]     ops-0: 0.0%
+2026-02-14 20:41:56,279 [MainThread]     ops-1: 0.0%
+2026-02-14 20:41:56,279 [MainThread] 
+  Durchschnittl. Auslastung:  10.1%
+2026-02-14 20:41:56,279 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:41:56,279 [MainThread]   Durchsatz:                  1.39 Aufgaben/s
+2026-02-14 20:41:56,279 [MainThread] ============================================================
+
+2026-02-14 20:41:56,280 [MainThread] 
+>>> Durchlauf 2/5 fuer Aufgabenklasse A
+2026-02-14 20:41:56,280 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:41:56,281 [ThreadPoolExecutor-1_0] Manager -> Award 'developer-0' fuer 'Requirements Analysis' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:41:56,782 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 20:41:56,783 [ThreadPoolExecutor-1_1] Manager -> Award 'developer-0' fuer 'System Design' (wait=0.501s, cfp=0.000s)
+2026-02-14 20:41:57,340 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 20:41:57,384 [ThreadPoolExecutor-1_2] Manager -> Award 'developer-0' fuer 'Modul A Development' (wait=1.102s, cfp=0.000s)
+2026-02-14 20:41:57,385 [ThreadPoolExecutor-1_4] Manager -> Award 'developer-1' fuer 'Modul C Development' (wait=1.102s, cfp=0.000s)
+2026-02-14 20:41:57,385 [ThreadPoolExecutor-1_3] Manager -> Award 'developer-1' fuer 'Modul B Development' (wait=1.102s, cfp=0.000s)
+2026-02-14 20:41:57,939 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 20:41:57,939 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 20:41:58,197 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 20:41:58,238 [ThreadPoolExecutor-1_5] Manager -> Award 'developer-0' fuer 'Integration' (wait=1.954s, cfp=0.000s)
+2026-02-14 20:41:58,764 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 20:41:58,793 [ThreadPoolExecutor-1_6] Manager -> Award 'developer-0' fuer 'System Testing' (wait=2.506s, cfp=0.000s)
+2026-02-14 20:41:59,219 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 20:41:59,245 [ThreadPoolExecutor-1_7] Manager -> Award 'developer-0' fuer 'Deployment' (wait=2.957s, cfp=0.000s)
+2026-02-14 20:41:59,458 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 20:41:59,458 [MainThread] 
+============================================================
+2026-02-14 20:41:59,458 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Contract-Net-Protocol)
+2026-02-14 20:41:59,459 [MainThread] ============================================================
+2026-02-14 20:41:59,459 [MainThread]   Gesamtlatenz:              3.178s
+2026-02-14 20:41:59,459 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:41:59,459 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:41:59,459 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:41:59,460 [MainThread]   Nachrichten gesamt:        176
+2026-02-14 20:41:59,460 [MainThread]   Delegations-Overhead:      11.224s
+2026-02-14 20:41:59,460 [MainThread]   Bottleneck-Events:         224
+2026-02-14 20:41:59,460 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 20:41:59,460 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:41:59,460 [MainThread]     analyst-0: 0.0%
+2026-02-14 20:41:59,460 [MainThread]     analyst-1: 0.0%
+2026-02-14 20:41:59,461 [MainThread]     developer-0: 87.3%
+2026-02-14 20:41:59,461 [MainThread]     developer-1: 42.5%
+2026-02-14 20:41:59,461 [MainThread]     developer-2: 0.0%
+2026-02-14 20:41:59,461 [MainThread]     ops-0: 0.0%
+2026-02-14 20:41:59,461 [MainThread]     ops-1: 0.0%
+2026-02-14 20:41:59,461 [MainThread] 
+  Durchschnittl. Auslastung:  18.5%
+2026-02-14 20:41:59,462 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:41:59,462 [MainThread]   Durchsatz:                  2.52 Aufgaben/s
+2026-02-14 20:41:59,462 [MainThread] ============================================================
+
+2026-02-14 20:41:59,462 [MainThread] 
+>>> Durchlauf 3/5 fuer Aufgabenklasse A
+2026-02-14 20:41:59,462 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:41:59,463 [ThreadPoolExecutor-2_0] Manager -> Award 'developer-0' fuer 'Requirements Analysis' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:41:59,864 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 20:41:59,864 [ThreadPoolExecutor-2_1] Manager -> Award 'developer-0' fuer 'System Design' (wait=0.401s, cfp=0.000s)
+2026-02-14 20:42:00,330 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 20:42:00,366 [ThreadPoolExecutor-2_3] Manager -> Award 'developer-0' fuer 'Modul B Development' (wait=0.901s, cfp=0.000s)
+2026-02-14 20:42:00,366 [ThreadPoolExecutor-2_2] Manager -> Award 'developer-0' fuer 'Modul A Development' (wait=0.902s, cfp=0.000s)
+2026-02-14 20:42:00,366 [ThreadPoolExecutor-2_4] Manager -> Award 'developer-0' fuer 'Modul C Development' (wait=0.902s, cfp=0.000s)
+2026-02-14 20:42:00,958 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 20:42:00,959 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 20:42:00,985 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 20:42:01,018 [ThreadPoolExecutor-2_5] Manager -> Award 'developer-0' fuer 'Integration' (wait=1.553s, cfp=0.000s)
+2026-02-14 20:42:01,518 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 20:42:01,519 [ThreadPoolExecutor-2_6] Manager -> Award 'developer-0' fuer 'System Testing' (wait=2.054s, cfp=0.000s)
+2026-02-14 20:42:01,966 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 20:42:01,971 [ThreadPoolExecutor-2_7] Manager -> Award 'developer-0' fuer 'Deployment' (wait=2.505s, cfp=0.000s)
+2026-02-14 20:42:02,180 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 20:42:02,180 [MainThread] 
+============================================================
+2026-02-14 20:42:02,180 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Contract-Net-Protocol)
+2026-02-14 20:42:02,180 [MainThread] ============================================================
+2026-02-14 20:42:02,181 [MainThread]   Gesamtlatenz:              2.718s
+2026-02-14 20:42:02,181 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:02,181 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:42:02,181 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:02,181 [MainThread]   Nachrichten gesamt:        176
+2026-02-14 20:42:02,182 [MainThread]   Delegations-Overhead:      9.218s
+2026-02-14 20:42:02,182 [MainThread]   Bottleneck-Events:         184
+2026-02-14 20:42:02,182 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 20:42:02,182 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:02,182 [MainThread]     analyst-0: 0.0%
+2026-02-14 20:42:02,183 [MainThread]     analyst-1: 0.0%
+2026-02-14 20:42:02,183 [MainThread]     developer-0: 100.0%
+2026-02-14 20:42:02,183 [MainThread]     developer-1: 0.0%
+2026-02-14 20:42:02,183 [MainThread]     developer-2: 0.0%
+2026-02-14 20:42:02,183 [MainThread]     ops-0: 0.0%
+2026-02-14 20:42:02,184 [MainThread]     ops-1: 0.0%
+2026-02-14 20:42:02,184 [MainThread] 
+  Durchschnittl. Auslastung:  14.3%
+2026-02-14 20:42:02,184 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:02,184 [MainThread]   Durchsatz:                  2.94 Aufgaben/s
+2026-02-14 20:42:02,184 [MainThread] ============================================================
+
+2026-02-14 20:42:02,184 [MainThread] 
+>>> Durchlauf 4/5 fuer Aufgabenklasse A
+2026-02-14 20:42:02,185 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:02,186 [ThreadPoolExecutor-3_0] Manager -> Award 'developer-0' fuer 'Requirements Analysis' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:02,627 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 20:42:02,637 [ThreadPoolExecutor-3_1] Manager -> Award 'developer-0' fuer 'System Design' (wait=0.451s, cfp=0.000s)
+2026-02-14 20:42:03,117 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 20:42:03,139 [ThreadPoolExecutor-3_2] Manager -> Award 'developer-0' fuer 'Modul A Development' (wait=0.952s, cfp=0.000s)
+2026-02-14 20:42:03,140 [ThreadPoolExecutor-3_3] Manager -> Award 'developer-1' fuer 'Modul B Development' (wait=0.952s, cfp=0.000s)
+2026-02-14 20:42:03,140 [ThreadPoolExecutor-3_4] Manager -> Award 'developer-2' fuer 'Modul C Development' (wait=0.952s, cfp=0.000s)
+2026-02-14 20:42:03,887 [ThreadPoolExecutor-3_2] Task A3 failed: Agent developer-0 failed on task A3
+2026-02-14 20:42:03,888 [MainThread]   Task 'Modul A Development' done (failed)
+2026-02-14 20:42:03,888 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 20:42:03,888 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 20:42:03,892 [ThreadPoolExecutor-3_5] Task 'Integration' skipped: dependency failed
+2026-02-14 20:42:03,892 [ThreadPoolExecutor-3_6] Task 'System Testing' skipped: dependency failed
+2026-02-14 20:42:03,892 [MainThread]   Task 'Integration' done (failed)
+2026-02-14 20:42:03,893 [MainThread]   Task 'System Testing' done (failed)
+2026-02-14 20:42:03,942 [ThreadPoolExecutor-3_7] Task 'Deployment' skipped: dependency failed
+2026-02-14 20:42:03,942 [MainThread]   Task 'Deployment' done (failed)
+2026-02-14 20:42:03,943 [MainThread] 
+============================================================
+2026-02-14 20:42:03,943 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Contract-Net-Protocol)
+2026-02-14 20:42:03,943 [MainThread] ============================================================
+2026-02-14 20:42:03,943 [MainThread]   Gesamtlatenz:              1.758s
+2026-02-14 20:42:03,943 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:03,943 [MainThread]   Aufgaben abgeschlossen:    4
+2026-02-14 20:42:03,943 [MainThread]   Aufgaben fehlgeschlagen:   4
+2026-02-14 20:42:03,944 [MainThread]   Nachrichten gesamt:        110
+2026-02-14 20:42:03,944 [MainThread]   Delegations-Overhead:      3.306s
+2026-02-14 20:42:03,944 [MainThread]   Bottleneck-Events:         169
+2026-02-14 20:42:03,944 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 20:42:03,944 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:03,944 [MainThread]     analyst-0: 0.0%
+2026-02-14 20:42:03,944 [MainThread]     analyst-1: 0.0%
+2026-02-14 20:42:03,944 [MainThread]     developer-0: 52.4%
+2026-02-14 20:42:03,945 [MainThread]     developer-1: 34.7%
+2026-02-14 20:42:03,945 [MainThread]     developer-2: 34.9%
+2026-02-14 20:42:03,945 [MainThread]     ops-0: 0.0%
+2026-02-14 20:42:03,945 [MainThread]     ops-1: 0.0%
+2026-02-14 20:42:03,945 [MainThread] 
+  Durchschnittl. Auslastung:  17.4%
+2026-02-14 20:42:03,945 [MainThread]   Erfolgsrate:                50.0%
+2026-02-14 20:42:03,946 [MainThread]   Durchsatz:                  2.28 Aufgaben/s
+2026-02-14 20:42:03,946 [MainThread] ============================================================
+
+2026-02-14 20:42:03,946 [MainThread] 
+>>> Durchlauf 5/5 fuer Aufgabenklasse A
+2026-02-14 20:42:03,946 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:03,947 [ThreadPoolExecutor-4_0] Manager -> Award 'developer-0' fuer 'Requirements Analysis' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:04,353 [MainThread]   Task 'Requirements Analysis' done (completed)
+2026-02-14 20:42:04,399 [ThreadPoolExecutor-4_1] Manager -> Award 'developer-0' fuer 'System Design' (wait=0.451s, cfp=0.000s)
+2026-02-14 20:42:04,985 [MainThread]   Task 'System Design' done (completed)
+2026-02-14 20:42:05,000 [ThreadPoolExecutor-4_2] Manager -> Award 'developer-0' fuer 'Modul A Development' (wait=1.053s, cfp=0.000s)
+2026-02-14 20:42:05,001 [ThreadPoolExecutor-4_4] Manager -> Award 'developer-0' fuer 'Modul C Development' (wait=1.052s, cfp=0.000s)
+2026-02-14 20:42:05,001 [ThreadPoolExecutor-4_3] Manager -> Award 'developer-1' fuer 'Modul B Development' (wait=1.053s, cfp=0.000s)
+2026-02-14 20:42:05,656 [MainThread]   Task 'Modul A Development' done (completed)
+2026-02-14 20:42:05,656 [MainThread]   Task 'Modul B Development' done (completed)
+2026-02-14 20:42:05,854 [MainThread]   Task 'Modul C Development' done (completed)
+2026-02-14 20:42:05,903 [ThreadPoolExecutor-4_5] Manager -> Award 'developer-0' fuer 'Integration' (wait=1.954s, cfp=0.000s)
+2026-02-14 20:42:06,417 [MainThread]   Task 'Integration' done (completed)
+2026-02-14 20:42:06,455 [ThreadPoolExecutor-4_6] Manager -> Award 'developer-0' fuer 'System Testing' (wait=2.505s, cfp=0.000s)
+2026-02-14 20:42:06,907 [MainThread]   Task 'System Testing' done (completed)
+2026-02-14 20:42:06,956 [ThreadPoolExecutor-4_7] Manager -> Award 'developer-0' fuer 'Deployment' (wait=3.006s, cfp=0.000s)
+2026-02-14 20:42:07,163 [MainThread]   Task 'Deployment' done (completed)
+2026-02-14 20:42:07,163 [MainThread] 
+============================================================
+2026-02-14 20:42:07,163 [MainThread]   ERGEBNISSE – Aufgabenklasse A (Contract-Net-Protocol)
+2026-02-14 20:42:07,164 [MainThread] ============================================================
+2026-02-14 20:42:07,164 [MainThread]   Gesamtlatenz:              3.217s
+2026-02-14 20:42:07,164 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:07,164 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:42:07,164 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:07,164 [MainThread]   Nachrichten gesamt:        176
+2026-02-14 20:42:07,165 [MainThread]   Delegations-Overhead:      11.074s
+2026-02-14 20:42:07,165 [MainThread]   Bottleneck-Events:         221
+2026-02-14 20:42:07,165 [MainThread]   Agenten eingesetzt:        7
+2026-02-14 20:42:07,165 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:07,166 [MainThread]     analyst-0: 0.0%
+2026-02-14 20:42:07,166 [MainThread]     analyst-1: 0.0%
+2026-02-14 20:42:07,166 [MainThread]     developer-0: 100.0%
+2026-02-14 20:42:07,166 [MainThread]     developer-1: 14.7%
+2026-02-14 20:42:07,166 [MainThread]     developer-2: 0.0%
+2026-02-14 20:42:07,167 [MainThread]     ops-0: 0.0%
+2026-02-14 20:42:07,167 [MainThread]     ops-1: 0.0%
+2026-02-14 20:42:07,167 [MainThread] 
+  Durchschnittl. Auslastung:  16.4%
+2026-02-14 20:42:07,167 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:07,167 [MainThread]   Durchsatz:                  2.49 Aufgaben/s
+2026-02-14 20:42:07,168 [MainThread] ============================================================
+
+2026-02-14 20:42:07,168 [MainThread] 
+************************************************************
+2026-02-14 20:42:07,168 [MainThread]   DURCHSCHNITT Aufgabenklasse A (5 Durchlaeufe)
+2026-02-14 20:42:07,168 [MainThread]   Avg Latenz:      3.329s
+2026-02-14 20:42:07,168 [MainThread]   Avg Erfolgsrate: 90.0%
+2026-02-14 20:42:07,169 [MainThread]   Avg Nachrichten: 163
+2026-02-14 20:42:07,169 [MainThread] ************************************************************
+
+2026-02-14 20:42:07,169 [MainThread] 
+>>> Durchlauf 1/5 fuer Aufgabenklasse B
+2026-02-14 20:42:07,169 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:07,171 [ThreadPoolExecutor-5_0] Manager -> Award 'security-expert' fuer 'Security Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:07,171 [ThreadPoolExecutor-5_1] Manager -> Award 'performance-expert' fuer 'Performance Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:07,172 [ThreadPoolExecutor-5_2] Manager -> Award 'usability-expert' fuer 'Usability Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:07,173 [ThreadPoolExecutor-5_3] Manager -> Award 'quality-expert' fuer 'Code Quality Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:07,173 [ThreadPoolExecutor-5_4] Manager -> Award 'architecture-expert' fuer 'Architecture Compliance' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:07,174 [ThreadPoolExecutor-5_5] Manager -> Award 'performance-expert' fuer 'Scalability Assessment' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:07,849 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 20:42:07,849 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 20:42:07,849 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 20:42:07,850 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 20:42:08,008 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 20:42:08,008 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 20:42:08,026 [ThreadPoolExecutor-5_6] Manager -> Award 'security-expert' fuer 'Review Consolidation' (wait=0.852s, cfp=0.000s)
+2026-02-14 20:42:08,499 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 20:42:08,528 [ThreadPoolExecutor-5_7] Manager -> Award 'security-expert' fuer 'Final Recommendation' (wait=1.353s, cfp=0.000s)
+2026-02-14 20:42:08,816 [ThreadPoolExecutor-5_7] Task B8 failed: Agent security-expert failed on task B8
+2026-02-14 20:42:08,816 [MainThread]   Task 'Final Recommendation' done (failed)
+2026-02-14 20:42:08,816 [MainThread] 
+============================================================
+2026-02-14 20:42:08,817 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Contract-Net-Protocol)
+2026-02-14 20:42:08,817 [MainThread] ============================================================
+2026-02-14 20:42:08,817 [MainThread]   Gesamtlatenz:              1.647s
+2026-02-14 20:42:08,817 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:08,817 [MainThread]   Aufgaben abgeschlossen:    7
+2026-02-14 20:42:08,818 [MainThread]   Aufgaben fehlgeschlagen:   1
+2026-02-14 20:42:08,818 [MainThread]   Nachrichten gesamt:        152
+2026-02-14 20:42:08,818 [MainThread]   Delegations-Overhead:      2.206s
+2026-02-14 20:42:08,818 [MainThread]   Bottleneck-Events:         44
+2026-02-14 20:42:08,818 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 20:42:08,819 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:08,819 [MainThread]     security-expert: 69.8%
+2026-02-14 20:42:08,819 [MainThread]     performance-expert: 63.4%
+2026-02-14 20:42:08,819 [MainThread]     usability-expert: 34.1%
+2026-02-14 20:42:08,819 [MainThread]     quality-expert: 38.7%
+2026-02-14 20:42:08,820 [MainThread]     architecture-expert: 50.6%
+2026-02-14 20:42:08,820 [MainThread]     generalist: 0.0%
+2026-02-14 20:42:08,820 [MainThread] 
+  Durchschnittl. Auslastung:  42.8%
+2026-02-14 20:42:08,820 [MainThread]   Erfolgsrate:                87.5%
+2026-02-14 20:42:08,820 [MainThread]   Durchsatz:                  4.25 Aufgaben/s
+2026-02-14 20:42:08,820 [MainThread] ============================================================
+
+2026-02-14 20:42:08,820 [MainThread] 
+>>> Durchlauf 2/5 fuer Aufgabenklasse B
+2026-02-14 20:42:08,821 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:08,821 [ThreadPoolExecutor-6_0] Manager -> Award 'security-expert' fuer 'Security Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:08,822 [ThreadPoolExecutor-6_1] Manager -> Award 'performance-expert' fuer 'Performance Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:08,823 [ThreadPoolExecutor-6_2] Manager -> Award 'usability-expert' fuer 'Usability Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:08,823 [ThreadPoolExecutor-6_3] Manager -> Award 'quality-expert' fuer 'Code Quality Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:08,824 [ThreadPoolExecutor-6_4] Manager -> Award 'architecture-expert' fuer 'Architecture Compliance' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:08,824 [ThreadPoolExecutor-6_5] Manager -> Award 'performance-expert' fuer 'Scalability Assessment' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:09,581 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 20:42:09,581 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 20:42:09,582 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 20:42:09,582 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 20:42:09,582 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 20:42:09,582 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 20:42:09,626 [ThreadPoolExecutor-6_6] Manager -> Award 'security-expert' fuer 'Review Consolidation' (wait=0.802s, cfp=0.000s)
+2026-02-14 20:42:10,063 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 20:42:10,078 [ThreadPoolExecutor-6_7] Manager -> Award 'security-expert' fuer 'Final Recommendation' (wait=1.253s, cfp=0.000s)
+2026-02-14 20:42:10,425 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 20:42:10,425 [MainThread] 
+============================================================
+2026-02-14 20:42:10,426 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Contract-Net-Protocol)
+2026-02-14 20:42:10,426 [MainThread] ============================================================
+2026-02-14 20:42:10,426 [MainThread]   Gesamtlatenz:              1.605s
+2026-02-14 20:42:10,426 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:10,426 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:42:10,427 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:10,427 [MainThread]   Nachrichten gesamt:        152
+2026-02-14 20:42:10,427 [MainThread]   Delegations-Overhead:      2.054s
+2026-02-14 20:42:10,427 [MainThread]   Bottleneck-Events:         41
+2026-02-14 20:42:10,427 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 20:42:10,428 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:10,428 [MainThread]     security-expert: 96.1%
+2026-02-14 20:42:10,428 [MainThread]     performance-expert: 87.2%
+2026-02-14 20:42:10,428 [MainThread]     usability-expert: 31.7%
+2026-02-14 20:42:10,428 [MainThread]     quality-expert: 39.1%
+2026-02-14 20:42:10,428 [MainThread]     architecture-expert: 40.0%
+2026-02-14 20:42:10,429 [MainThread]     generalist: 0.0%
+2026-02-14 20:42:10,429 [MainThread] 
+  Durchschnittl. Auslastung:  49.0%
+2026-02-14 20:42:10,429 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:10,429 [MainThread]   Durchsatz:                  4.99 Aufgaben/s
+2026-02-14 20:42:10,429 [MainThread] ============================================================
+
+2026-02-14 20:42:10,429 [MainThread] 
+>>> Durchlauf 3/5 fuer Aufgabenklasse B
+2026-02-14 20:42:10,430 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:10,431 [ThreadPoolExecutor-7_0] Manager -> Award 'security-expert' fuer 'Security Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:10,431 [ThreadPoolExecutor-7_1] Manager -> Award 'performance-expert' fuer 'Performance Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:10,432 [ThreadPoolExecutor-7_2] Manager -> Award 'usability-expert' fuer 'Usability Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:10,433 [ThreadPoolExecutor-7_3] Manager -> Award 'quality-expert' fuer 'Code Quality Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:10,434 [ThreadPoolExecutor-7_4] Manager -> Award 'architecture-expert' fuer 'Architecture Compliance' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:10,434 [ThreadPoolExecutor-7_5] Manager -> Award 'performance-expert' fuer 'Scalability Assessment' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:11,145 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 20:42:11,146 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 20:42:11,146 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 20:42:11,146 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 20:42:11,146 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 20:42:11,147 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 20:42:11,186 [ThreadPoolExecutor-7_6] Manager -> Award 'security-expert' fuer 'Review Consolidation' (wait=0.752s, cfp=0.000s)
+2026-02-14 20:42:11,521 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 20:42:11,539 [ThreadPoolExecutor-7_7] Manager -> Award 'security-expert' fuer 'Final Recommendation' (wait=1.102s, cfp=0.000s)
+2026-02-14 20:42:11,798 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 20:42:11,798 [MainThread] 
+============================================================
+2026-02-14 20:42:11,798 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Contract-Net-Protocol)
+2026-02-14 20:42:11,798 [MainThread] ============================================================
+2026-02-14 20:42:11,799 [MainThread]   Gesamtlatenz:              1.368s
+2026-02-14 20:42:11,799 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:11,799 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:42:11,799 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:11,799 [MainThread]   Nachrichten gesamt:        152
+2026-02-14 20:42:11,799 [MainThread]   Delegations-Overhead:      1.854s
+2026-02-14 20:42:11,800 [MainThread]   Bottleneck-Events:         37
+2026-02-14 20:42:11,800 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 20:42:11,800 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:11,800 [MainThread]     security-expert: 95.5%
+2026-02-14 20:42:11,800 [MainThread]     performance-expert: 90.6%
+2026-02-14 20:42:11,801 [MainThread]     usability-expert: 35.6%
+2026-02-14 20:42:11,801 [MainThread]     quality-expert: 47.8%
+2026-02-14 20:42:11,801 [MainThread]     architecture-expert: 48.6%
+2026-02-14 20:42:11,801 [MainThread]     generalist: 0.0%
+2026-02-14 20:42:11,801 [MainThread] 
+  Durchschnittl. Auslastung:  53.0%
+2026-02-14 20:42:11,801 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:11,802 [MainThread]   Durchsatz:                  5.85 Aufgaben/s
+2026-02-14 20:42:11,802 [MainThread] ============================================================
+
+2026-02-14 20:42:11,802 [MainThread] 
+>>> Durchlauf 4/5 fuer Aufgabenklasse B
+2026-02-14 20:42:11,802 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:11,803 [ThreadPoolExecutor-8_0] Manager -> Award 'security-expert' fuer 'Security Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:11,804 [ThreadPoolExecutor-8_1] Manager -> Award 'performance-expert' fuer 'Performance Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:11,805 [ThreadPoolExecutor-8_2] Manager -> Award 'usability-expert' fuer 'Usability Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:11,807 [ThreadPoolExecutor-8_3] Manager -> Award 'quality-expert' fuer 'Code Quality Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:11,808 [ThreadPoolExecutor-8_4] Manager -> Award 'architecture-expert' fuer 'Architecture Compliance' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:11,808 [ThreadPoolExecutor-8_5] Manager -> Award 'performance-expert' fuer 'Scalability Assessment' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:12,602 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 20:42:12,602 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 20:42:12,602 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 20:42:12,603 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 20:42:12,603 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 20:42:12,603 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 20:42:12,611 [ThreadPoolExecutor-8_6] Manager -> Award 'security-expert' fuer 'Review Consolidation' (wait=0.802s, cfp=0.000s)
+2026-02-14 20:42:12,961 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 20:42:12,962 [ThreadPoolExecutor-8_7] Manager -> Award 'security-expert' fuer 'Final Recommendation' (wait=1.152s, cfp=0.000s)
+2026-02-14 20:42:13,322 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 20:42:13,322 [MainThread] 
+============================================================
+2026-02-14 20:42:13,322 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Contract-Net-Protocol)
+2026-02-14 20:42:13,323 [MainThread] ============================================================
+2026-02-14 20:42:13,323 [MainThread]   Gesamtlatenz:              1.520s
+2026-02-14 20:42:13,323 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:13,323 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:42:13,323 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:13,324 [MainThread]   Nachrichten gesamt:        152
+2026-02-14 20:42:13,324 [MainThread]   Delegations-Overhead:      1.954s
+2026-02-14 20:42:13,324 [MainThread]   Bottleneck-Events:         39
+2026-02-14 20:42:13,324 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 20:42:13,324 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:13,324 [MainThread]     security-expert: 99.2%
+2026-02-14 20:42:13,325 [MainThread]     performance-expert: 85.1%
+2026-02-14 20:42:13,325 [MainThread]     usability-expert: 31.1%
+2026-02-14 20:42:13,325 [MainThread]     quality-expert: 44.4%
+2026-02-14 20:42:13,325 [MainThread]     architecture-expert: 51.6%
+2026-02-14 20:42:13,325 [MainThread]     generalist: 0.0%
+2026-02-14 20:42:13,326 [MainThread] 
+  Durchschnittl. Auslastung:  51.9%
+2026-02-14 20:42:13,326 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:13,326 [MainThread]   Durchsatz:                  5.26 Aufgaben/s
+2026-02-14 20:42:13,326 [MainThread] ============================================================
+
+2026-02-14 20:42:13,326 [MainThread] 
+>>> Durchlauf 5/5 fuer Aufgabenklasse B
+2026-02-14 20:42:13,327 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 8 Aufgaben
+============================================================
+2026-02-14 20:42:13,328 [ThreadPoolExecutor-9_0] Manager -> Award 'security-expert' fuer 'Security Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:13,328 [ThreadPoolExecutor-9_1] Manager -> Award 'performance-expert' fuer 'Performance Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:13,329 [ThreadPoolExecutor-9_2] Manager -> Award 'usability-expert' fuer 'Usability Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:13,329 [ThreadPoolExecutor-9_3] Manager -> Award 'quality-expert' fuer 'Code Quality Review' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:13,330 [ThreadPoolExecutor-9_4] Manager -> Award 'architecture-expert' fuer 'Architecture Compliance' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:13,330 [ThreadPoolExecutor-9_5] Manager -> Award 'performance-expert' fuer 'Scalability Assessment' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:14,020 [MainThread]   Task 'Security Review' done (completed)
+2026-02-14 20:42:14,031 [MainThread]   Task 'Performance Review' done (completed)
+2026-02-14 20:42:14,031 [MainThread]   Task 'Usability Review' done (completed)
+2026-02-14 20:42:14,031 [MainThread]   Task 'Code Quality Review' done (completed)
+2026-02-14 20:42:14,053 [MainThread]   Task 'Architecture Compliance' done (completed)
+2026-02-14 20:42:14,054 [MainThread]   Task 'Scalability Assessment' done (completed)
+2026-02-14 20:42:14,083 [ThreadPoolExecutor-9_6] Manager -> Award 'security-expert' fuer 'Review Consolidation' (wait=0.752s, cfp=0.000s)
+2026-02-14 20:42:14,486 [MainThread]   Task 'Review Consolidation' done (completed)
+2026-02-14 20:42:14,534 [ThreadPoolExecutor-9_7] Manager -> Award 'security-expert' fuer 'Final Recommendation' (wait=1.203s, cfp=0.000s)
+2026-02-14 20:42:14,841 [MainThread]   Task 'Final Recommendation' done (completed)
+2026-02-14 20:42:14,841 [MainThread] 
+============================================================
+2026-02-14 20:42:14,842 [MainThread]   ERGEBNISSE – Aufgabenklasse B (Contract-Net-Protocol)
+2026-02-14 20:42:14,842 [MainThread] ============================================================
+2026-02-14 20:42:14,842 [MainThread]   Gesamtlatenz:              1.515s
+2026-02-14 20:42:14,842 [MainThread]   Aufgaben gesamt:           8
+2026-02-14 20:42:14,842 [MainThread]   Aufgaben abgeschlossen:    8
+2026-02-14 20:42:14,842 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:14,843 [MainThread]   Nachrichten gesamt:        152
+2026-02-14 20:42:14,843 [MainThread]   Delegations-Overhead:      1.955s
+2026-02-14 20:42:14,843 [MainThread]   Bottleneck-Events:         39
+2026-02-14 20:42:14,843 [MainThread]   Agenten eingesetzt:        6
+2026-02-14 20:42:14,843 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:14,843 [MainThread]     security-expert: 92.5%
+2026-02-14 20:42:14,844 [MainThread]     performance-expert: 89.0%
+2026-02-14 20:42:14,844 [MainThread]     usability-expert: 35.7%
+2026-02-14 20:42:14,844 [MainThread]     quality-expert: 43.3%
+2026-02-14 20:42:14,844 [MainThread]     architecture-expert: 47.7%
+2026-02-14 20:42:14,844 [MainThread]     generalist: 0.0%
+2026-02-14 20:42:14,844 [MainThread] 
+  Durchschnittl. Auslastung:  51.4%
+2026-02-14 20:42:14,845 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:14,845 [MainThread]   Durchsatz:                  5.28 Aufgaben/s
+2026-02-14 20:42:14,845 [MainThread] ============================================================
+
+2026-02-14 20:42:14,845 [MainThread] 
+************************************************************
+2026-02-14 20:42:14,845 [MainThread]   DURCHSCHNITT Aufgabenklasse B (5 Durchlaeufe)
+2026-02-14 20:42:14,845 [MainThread]   Avg Latenz:      1.531s
+2026-02-14 20:42:14,845 [MainThread]   Avg Erfolgsrate: 97.5%
+2026-02-14 20:42:14,846 [MainThread]   Avg Nachrichten: 152
+2026-02-14 20:42:14,846 [MainThread] ************************************************************
+
+2026-02-14 20:42:14,846 [MainThread] 
+>>> Durchlauf 1/5 fuer Aufgabenklasse C
+2026-02-14 20:42:14,846 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 10 Aufgaben
+============================================================
+2026-02-14 20:42:14,847 [ThreadPoolExecutor-10_0] Manager -> Award 'worker-3' fuer 'Workload Unit 1' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:14,848 [ThreadPoolExecutor-10_1] Manager -> Award 'worker-3' fuer 'Workload Unit 2' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:14,848 [ThreadPoolExecutor-10_2] Manager -> Award 'worker-1' fuer 'Workload Unit 3' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:14,849 [ThreadPoolExecutor-10_4] Manager -> Award 'worker-2' fuer 'Workload Unit 5' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:14,850 [ThreadPoolExecutor-10_5] Manager -> Award 'worker-2' fuer 'Workload Unit 6' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:14,850 [ThreadPoolExecutor-10_6] Manager -> Award 'worker-0' fuer 'Workload Unit 7' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:15,076 [ThreadPoolExecutor-10_1] Manager -> Award 'worker-1' fuer 'Workload Unit 9' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:15,232 [ThreadPoolExecutor-10_2] Manager -> Award 'worker-1' fuer 'Workload Unit 10' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:15,320 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 20:42:15,320 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 20:42:15,320 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 20:42:15,350 [ThreadPoolExecutor-10_3] Manager -> Award 'worker-3' fuer 'Workload Unit 4' (wait=0.501s, cfp=0.000s)
+2026-02-14 20:42:15,352 [ThreadPoolExecutor-10_7] Manager -> Award 'worker-2' fuer 'Workload Unit 8' (wait=0.501s, cfp=0.000s)
+2026-02-14 20:42:15,654 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 20:42:15,654 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 20:42:15,655 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 20:42:15,674 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 20:42:16,208 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 20:42:16,208 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 20:42:16,208 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 20:42:16,209 [MainThread] 
+============================================================
+2026-02-14 20:42:16,209 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Contract-Net-Protocol)
+2026-02-14 20:42:16,209 [MainThread] ============================================================
+2026-02-14 20:42:16,209 [MainThread]   Gesamtlatenz:              1.362s
+2026-02-14 20:42:16,209 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 20:42:16,210 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 20:42:16,210 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:16,210 [MainThread]   Nachrichten gesamt:        130
+2026-02-14 20:42:16,210 [MainThread]   Delegations-Overhead:      1.002s
+2026-02-14 20:42:16,210 [MainThread]   Bottleneck-Events:         20
+2026-02-14 20:42:16,211 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 20:42:16,211 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:16,211 [MainThread]     worker-0: 60.4%
+2026-02-14 20:42:16,211 [MainThread]     worker-1: 100.0%
+2026-02-14 20:42:16,211 [MainThread]     worker-2: 100.0%
+2026-02-14 20:42:16,212 [MainThread]     worker-3: 73.6%
+2026-02-14 20:42:16,212 [MainThread] 
+  Durchschnittl. Auslastung:  83.5%
+2026-02-14 20:42:16,212 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:16,212 [MainThread]   Durchsatz:                  7.34 Aufgaben/s
+2026-02-14 20:42:16,212 [MainThread] ============================================================
+
+2026-02-14 20:42:16,213 [MainThread] 
+>>> Durchlauf 2/5 fuer Aufgabenklasse C
+2026-02-14 20:42:16,213 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 10 Aufgaben
+============================================================
+2026-02-14 20:42:16,214 [ThreadPoolExecutor-11_0] Manager -> Award 'worker-2' fuer 'Workload Unit 1' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,216 [ThreadPoolExecutor-11_1] Manager -> Award 'worker-3' fuer 'Workload Unit 2' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,216 [ThreadPoolExecutor-11_2] Manager -> Award 'worker-3' fuer 'Workload Unit 3' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,218 [ThreadPoolExecutor-11_4] Manager -> Award 'worker-0' fuer 'Workload Unit 5' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,218 [ThreadPoolExecutor-11_5] Manager -> Award 'worker-0' fuer 'Workload Unit 6' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,220 [ThreadPoolExecutor-11_6] Manager -> Award 'worker-1' fuer 'Workload Unit 7' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,514 [ThreadPoolExecutor-11_6] Manager -> Award 'worker-1' fuer 'Workload Unit 9' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,701 [ThreadPoolExecutor-11_1] Manager -> Award 'worker-3' fuer 'Workload Unit 10' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:16,816 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 20:42:16,816 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 20:42:16,816 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 20:42:16,819 [ThreadPoolExecutor-11_3] Manager -> Award 'worker-2' fuer 'Workload Unit 4' (wait=0.601s, cfp=0.000s)
+2026-02-14 20:42:16,872 [ThreadPoolExecutor-11_7] Manager -> Award 'worker-0' fuer 'Workload Unit 8' (wait=0.651s, cfp=0.000s)
+2026-02-14 20:42:17,537 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 20:42:17,537 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 20:42:17,538 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 20:42:17,538 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 20:42:17,538 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 20:42:17,538 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 20:42:17,538 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 20:42:17,538 [MainThread] 
+============================================================
+2026-02-14 20:42:17,539 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Contract-Net-Protocol)
+2026-02-14 20:42:17,539 [MainThread] ============================================================
+2026-02-14 20:42:17,539 [MainThread]   Gesamtlatenz:              1.325s
+2026-02-14 20:42:17,539 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 20:42:17,539 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 20:42:17,539 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:17,540 [MainThread]   Nachrichten gesamt:        130
+2026-02-14 20:42:17,540 [MainThread]   Delegations-Overhead:      1.253s
+2026-02-14 20:42:17,540 [MainThread]   Bottleneck-Events:         25
+2026-02-14 20:42:17,540 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 20:42:17,540 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:17,540 [MainThread]     worker-0: 100.0%
+2026-02-14 20:42:17,541 [MainThread]     worker-1: 60.1%
+2026-02-14 20:42:17,541 [MainThread]     worker-2: 99.5%
+2026-02-14 20:42:17,541 [MainThread]     worker-3: 100.0%
+2026-02-14 20:42:17,541 [MainThread] 
+  Durchschnittl. Auslastung:  89.9%
+2026-02-14 20:42:17,541 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:17,541 [MainThread]   Durchsatz:                  7.55 Aufgaben/s
+2026-02-14 20:42:17,542 [MainThread] ============================================================
+
+2026-02-14 20:42:17,542 [MainThread] 
+>>> Durchlauf 3/5 fuer Aufgabenklasse C
+2026-02-14 20:42:17,542 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 10 Aufgaben
+============================================================
+2026-02-14 20:42:17,543 [ThreadPoolExecutor-12_0] Manager -> Award 'worker-1' fuer 'Workload Unit 1' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:17,544 [ThreadPoolExecutor-12_1] Manager -> Award 'worker-1' fuer 'Workload Unit 2' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:17,544 [ThreadPoolExecutor-12_2] Manager -> Award 'worker-3' fuer 'Workload Unit 3' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:17,545 [ThreadPoolExecutor-12_4] Manager -> Award 'worker-0' fuer 'Workload Unit 5' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:17,546 [ThreadPoolExecutor-12_5] Manager -> Award 'worker-0' fuer 'Workload Unit 6' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:17,546 [ThreadPoolExecutor-12_6] Manager -> Award 'worker-2' fuer 'Workload Unit 7' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:17,866 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 20:42:18,114 [ThreadPoolExecutor-12_5] Manager -> Award 'worker-3' fuer 'Workload Unit 10' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:18,148 [ThreadPoolExecutor-12_7] Manager -> Award 'worker-0' fuer 'Workload Unit 8' (wait=0.601s, cfp=0.000s)
+2026-02-14 20:42:18,562 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 20:42:18,562 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 20:42:18,568 [ThreadPoolExecutor-12_0] Manager -> Award 'worker-1' fuer 'Workload Unit 9' (wait=0.000s, cfp=0.702s)
+2026-02-14 20:42:18,597 [ThreadPoolExecutor-12_3] Manager -> Award 'worker-3' fuer 'Workload Unit 4' (wait=1.052s, cfp=0.000s)
+2026-02-14 20:42:19,045 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 20:42:19,045 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 20:42:19,045 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 20:42:19,045 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 20:42:19,185 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 20:42:19,185 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 20:42:19,185 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 20:42:19,185 [MainThread] 
+============================================================
+2026-02-14 20:42:19,185 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Contract-Net-Protocol)
+2026-02-14 20:42:19,185 [MainThread] ============================================================
+2026-02-14 20:42:19,186 [MainThread]   Gesamtlatenz:              1.643s
+2026-02-14 20:42:19,186 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 20:42:19,186 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 20:42:19,186 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:19,186 [MainThread]   Nachrichten gesamt:        242
+2026-02-14 20:42:19,186 [MainThread]   Delegations-Overhead:      2.355s
+2026-02-14 20:42:19,186 [MainThread]   Bottleneck-Events:         47
+2026-02-14 20:42:19,186 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 20:42:19,187 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:19,187 [MainThread]     worker-0: 100.0%
+2026-02-14 20:42:19,187 [MainThread]     worker-1: 100.0%
+2026-02-14 20:42:19,187 [MainThread]     worker-2: 60.7%
+2026-02-14 20:42:19,187 [MainThread]     worker-3: 92.7%
+2026-02-14 20:42:19,187 [MainThread] 
+  Durchschnittl. Auslastung:  88.3%
+2026-02-14 20:42:19,187 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:19,188 [MainThread]   Durchsatz:                  6.09 Aufgaben/s
+2026-02-14 20:42:19,188 [MainThread] ============================================================
+
+2026-02-14 20:42:19,188 [MainThread] 
+>>> Durchlauf 4/5 fuer Aufgabenklasse C
+2026-02-14 20:42:19,188 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 10 Aufgaben
+============================================================
+2026-02-14 20:42:19,189 [ThreadPoolExecutor-13_0] Manager -> Award 'worker-1' fuer 'Workload Unit 1' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,189 [ThreadPoolExecutor-13_1] Manager -> Award 'worker-1' fuer 'Workload Unit 2' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,190 [ThreadPoolExecutor-13_2] Manager -> Award 'worker-0' fuer 'Workload Unit 3' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,191 [ThreadPoolExecutor-13_4] Manager -> Award 'worker-0' fuer 'Workload Unit 5' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,192 [ThreadPoolExecutor-13_5] Manager -> Award 'worker-2' fuer 'Workload Unit 6' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,193 [ThreadPoolExecutor-13_6] Manager -> Award 'worker-2' fuer 'Workload Unit 7' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,476 [ThreadPoolExecutor-13_1] Manager -> Award 'worker-3' fuer 'Workload Unit 9' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,570 [ThreadPoolExecutor-13_0] Manager -> Award 'worker-1' fuer 'Workload Unit 10' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:19,570 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 20:42:19,570 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 20:42:19,592 [ThreadPoolExecutor-13_3] Manager -> Award 'worker-1' fuer 'Workload Unit 4' (wait=0.401s, cfp=0.000s)
+2026-02-14 20:42:20,077 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 20:42:20,243 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 20:42:20,243 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 20:42:20,381 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 20:42:20,381 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 20:42:20,396 [ThreadPoolExecutor-13_7] Manager -> Award 'worker-1' fuer 'Workload Unit 8' (wait=1.202s, cfp=0.000s)
+2026-02-14 20:42:20,771 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 20:42:20,771 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 20:42:20,771 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 20:42:20,772 [MainThread] 
+============================================================
+2026-02-14 20:42:20,772 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Contract-Net-Protocol)
+2026-02-14 20:42:20,772 [MainThread] ============================================================
+2026-02-14 20:42:20,772 [MainThread]   Gesamtlatenz:              1.584s
+2026-02-14 20:42:20,773 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 20:42:20,773 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 20:42:20,773 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:20,773 [MainThread]   Nachrichten gesamt:        130
+2026-02-14 20:42:20,773 [MainThread]   Delegations-Overhead:      1.604s
+2026-02-14 20:42:20,773 [MainThread]   Bottleneck-Events:         32
+2026-02-14 20:42:20,774 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 20:42:20,774 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:20,774 [MainThread]     worker-0: 96.6%
+2026-02-14 20:42:20,774 [MainThread]     worker-1: 100.0%
+2026-02-14 20:42:20,774 [MainThread]     worker-2: 100.0%
+2026-02-14 20:42:20,774 [MainThread]     worker-3: 48.5%
+2026-02-14 20:42:20,775 [MainThread] 
+  Durchschnittl. Auslastung:  86.3%
+2026-02-14 20:42:20,775 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:20,775 [MainThread]   Durchsatz:                  6.31 Aufgaben/s
+2026-02-14 20:42:20,775 [MainThread] ============================================================
+
+2026-02-14 20:42:20,775 [MainThread] 
+>>> Durchlauf 5/5 fuer Aufgabenklasse C
+2026-02-14 20:42:20,775 [MainThread] 
+============================================================
+CONTRACT-NET-PROTOCOL – Starte 10 Aufgaben
+============================================================
+2026-02-14 20:42:20,776 [ThreadPoolExecutor-14_0] Manager -> Award 'worker-2' fuer 'Workload Unit 1' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:20,777 [ThreadPoolExecutor-14_1] Manager -> Award 'worker-2' fuer 'Workload Unit 2' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:20,777 [ThreadPoolExecutor-14_2] Manager -> Award 'worker-1' fuer 'Workload Unit 3' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:20,779 [ThreadPoolExecutor-14_4] Manager -> Award 'worker-1' fuer 'Workload Unit 5' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:20,779 [ThreadPoolExecutor-14_5] Manager -> Award 'worker-3' fuer 'Workload Unit 6' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:20,780 [ThreadPoolExecutor-14_6] Manager -> Award 'worker-3' fuer 'Workload Unit 7' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:21,336 [ThreadPoolExecutor-14_5] Manager -> Award 'worker-0' fuer 'Workload Unit 9' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:21,388 [ThreadPoolExecutor-14_2] Manager -> Award 'worker-1' fuer 'Workload Unit 10' (wait=0.000s, cfp=0.000s)
+2026-02-14 20:42:21,444 [MainThread]   Task 'Workload Unit 1' done (completed)
+2026-02-14 20:42:21,538 [MainThread]   Task 'Workload Unit 2' done (completed)
+2026-02-14 20:42:21,539 [MainThread]   Task 'Workload Unit 3' done (completed)
+2026-02-14 20:42:21,580 [ThreadPoolExecutor-14_3] Manager -> Award 'worker-2' fuer 'Workload Unit 4' (wait=0.802s, cfp=0.000s)
+2026-02-14 20:42:21,782 [ThreadPoolExecutor-14_7] Manager -> Award 'worker-3' fuer 'Workload Unit 8' (wait=1.002s, cfp=0.000s)
+2026-02-14 20:42:21,983 [MainThread]   Task 'Workload Unit 4' done (completed)
+2026-02-14 20:42:21,983 [MainThread]   Task 'Workload Unit 5' done (completed)
+2026-02-14 20:42:21,983 [MainThread]   Task 'Workload Unit 6' done (completed)
+2026-02-14 20:42:21,983 [MainThread]   Task 'Workload Unit 7' done (completed)
+2026-02-14 20:42:23,149 [MainThread]   Task 'Workload Unit 8' done (completed)
+2026-02-14 20:42:23,149 [MainThread]   Task 'Workload Unit 9' done (completed)
+2026-02-14 20:42:23,149 [MainThread]   Task 'Workload Unit 10' done (completed)
+2026-02-14 20:42:23,149 [MainThread] 
+============================================================
+2026-02-14 20:42:23,149 [MainThread]   ERGEBNISSE – Aufgabenklasse C (Contract-Net-Protocol)
+2026-02-14 20:42:23,150 [MainThread] ============================================================
+2026-02-14 20:42:23,150 [MainThread]   Gesamtlatenz:              2.374s
+2026-02-14 20:42:23,150 [MainThread]   Aufgaben gesamt:           10
+2026-02-14 20:42:23,150 [MainThread]   Aufgaben abgeschlossen:    10
+2026-02-14 20:42:23,151 [MainThread]   Aufgaben fehlgeschlagen:   0
+2026-02-14 20:42:23,151 [MainThread]   Nachrichten gesamt:        130
+2026-02-14 20:42:23,151 [MainThread]   Delegations-Overhead:      1.804s
+2026-02-14 20:42:23,151 [MainThread]   Bottleneck-Events:         36
+2026-02-14 20:42:23,151 [MainThread]   Agenten eingesetzt:        4
+2026-02-14 20:42:23,152 [MainThread] 
+  --- Agentenauslastung ---
+2026-02-14 20:42:23,152 [MainThread]     worker-0: 26.0%
+2026-02-14 20:42:23,152 [MainThread]     worker-1: 94.4%
+2026-02-14 20:42:23,152 [MainThread]     worker-2: 77.1%
+2026-02-14 20:42:23,152 [MainThread]     worker-3: 100.0%
+2026-02-14 20:42:23,153 [MainThread] 
+  Durchschnittl. Auslastung:  74.3%
+2026-02-14 20:42:23,153 [MainThread]   Erfolgsrate:                100.0%
+2026-02-14 20:42:23,153 [MainThread]   Durchsatz:                  4.21 Aufgaben/s
+2026-02-14 20:42:23,153 [MainThread] ============================================================
+
+2026-02-14 20:42:23,153 [MainThread] 
+************************************************************
+2026-02-14 20:42:23,153 [MainThread]   DURCHSCHNITT Aufgabenklasse C (5 Durchlaeufe)
+2026-02-14 20:42:23,154 [MainThread]   Avg Latenz:      1.658s
+2026-02-14 20:42:23,154 [MainThread]   Avg Erfolgsrate: 100.0%
+2026-02-14 20:42:23,154 [MainThread]   Avg Nachrichten: 152
+2026-02-14 20:42:23,154 [MainThread] ************************************************************
+
