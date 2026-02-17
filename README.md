@@ -74,6 +74,23 @@ contract-net-protocol/
 | **B** | Rollenbasiertes Review (6 parallele Reviews → Consolidation → Recommendation) | 5 Experten (security, performance, usability, quality, architecture) + 1 Generalist |
 | **C** | Ressourcenallokation mit Kapazitätslimits (10 Workload-Units, zufällige Dependencies) | 4 Worker mit variabler Geschwindigkeit |
 
+### Task-Flow pro Klasse
+
+**Klasse A** – Sequenziell mit einer parallelen Phase:
+```
+A1 → A2 → A3,A4,A5 (parallel) → A6 → A7 → A8
+```
+
+**Klasse B** – 6 parallele Reviews, dann Merge:
+```
+B1,B2,B3,B4,B5,B6 (parallel, je required_role) → B7 (Consolidation) → B8 (Recommendation)
+```
+
+**Klasse C** – Partiell parallel mit Merge-Punkten:
+```
+C1,C2,C3,C5,C6,C9,C10 … → C4 (dep: C1,C2), C8 (dep: C5,C6)
+```
+
 ## Verwendung
 
 ```bash
